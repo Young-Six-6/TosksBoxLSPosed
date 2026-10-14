@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Android / Gradle  ——  TosksBoxHook (LSPosed module)
+# ---------------------------------------------------------------------------
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration (contains machine-specific sdk.dir)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.navigation/
+
+# Android build outputs
+*.apk
+*.aar
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated sources
+bin/
+gen/
+out/
+release/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Signing material — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Logs & crash dumps
+*.log
+*.hprof
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

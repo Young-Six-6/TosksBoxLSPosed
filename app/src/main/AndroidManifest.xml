@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="tosksboxhook" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Tosks Box 1.69 hook" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
