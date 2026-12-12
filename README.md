@@ -8,3 +8,7 @@
 > direction, including all reverse engineering, hook code.
 > The code has not been long-term audited by humans — evaluate the risk yourself;
 > human review and PRs are welcome.
+
+解锁Tosksbox会员功能，仅支持lsposed，不支持lspatch
+
+理论支持Tosks Box_1.65
